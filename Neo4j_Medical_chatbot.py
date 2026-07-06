@@ -24,10 +24,10 @@ class Neo4jHandler:
                 return None
 
 # Setup Claude 2 API
-claude_client = Client(api_key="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")
+claude_client = Client(api_key="###")
 
 # Setup Tavily API
-tavily_client = TavilyClient(api_key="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")
+tavily_client = TavilyClient(api_key="###")
 
 # Setup DuckDuckGo
 duckduckgo_client = DuckDuckGoSearchResults()
